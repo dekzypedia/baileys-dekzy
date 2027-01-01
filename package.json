@@ -14,7 +14,8 @@
     "./WAProto": {
       "types": "./WAProto/index.d.ts",
       "default": "./WAProto/index.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "keywords": [
     "whatsapp",
